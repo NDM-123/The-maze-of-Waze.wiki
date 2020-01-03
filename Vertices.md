@@ -1,5 +1,3 @@
-# vertices
-
 ## Preview
 Every map can be constructed as a graph, and every graph is built from vertices...
 The nodeData class is in charge of creating and in storing unique data that each data holds.
